@@ -19,7 +19,7 @@ The neural network is fed a 10-dimensional vector:
 9. **Current round PzkD bet** (The amount of money the AI has put into the pot in the current round).
 10. **Current round max bet** (The biggest amount of money put into the pot in this round. All players have to match this amount to continue playing).
 
-After that the vector goes into one hidden layer before exiting the neural net, using the sigmoid activating function. The output of the Neural Network indicated the percentage of the AI's current stack that should go into the pot.
+After that the vector goes into one hidden layer before exiting the neural net, using the sigmoid activating function. The output of the Neural Network indicates the percentage of the AI's current stack that should go into the pot.
 
 ### Training:
 
