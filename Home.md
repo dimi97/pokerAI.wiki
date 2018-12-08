@@ -6,12 +6,14 @@ Welcome to the pokerAI wiki!
 
 
 
-TODO: Implement genetic algorithm. Create 1000 different neural networks with random weights. Test which perform the best and generate more using previous weights. 
+# TODO:
 
-Update game to support 2 cards.
+ 1. * Implement genetic algorithm. Create 1000 different neural networks with random weights. Test which perform the best and generate more using previous weights. 
 
-Update game to support later stages of the game.
+2. * Update game to support 2 cards.
 
-Create flop expert,turn expert and river expert neural nets. The nets will be fed information from the previous rounds.
+3. * Update game to support later stages of the game.
 
-Repeat training with genetic algorithm.
+4. * Create flop expert,turn expert and river expert neural nets. The nets will be fed information from the previous rounds.
+
+5. * Repeat training with genetic algorithm.
