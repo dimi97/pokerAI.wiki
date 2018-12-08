@@ -6,7 +6,7 @@ Welcome to the pokerAI wiki!
 
 pokerAI.name="**PzkD**";
 
-![123](https://regmedia.co.uk/2017/01/13/poker.jpg?x=442&y=293&crop=1)
+![123](https://www.gutshotmagazine.com/uploads/news/5691.jpg)
 
 ## The Neural Network:
 
