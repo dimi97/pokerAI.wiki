@@ -35,7 +35,9 @@ After that the vector goes into one hidden layer before exiting the neural net, 
 ![Genetic Algorithm](https://s3-ap-south-1.amazonaws.com/av-blog-media/wp-content/uploads/2017/07/22175311/gadiagram-300x196.png)
 
 ### Second Stage:
-When the first round of training gives sufficient results, the game gets updated. A second card is added and the game will continue post-flop. Neural Networks will be created that are experts in flop,turn and river play.
+When the first round of training gives sufficient results, the game gets updated. A second card is added and the game will continue post-flop, making the game a genuine No Limit-Texas Holdem Poker game. Neural Networks will be created that are experts in flop,turn and river play.
+
+![Texas Holdem](http://www.topfivepoker.com/wp-content/uploads/texasholdem.jpg)
 
 ### Second Stage training:
 First stage training will be used again until the AI has reached a significant level o play.
