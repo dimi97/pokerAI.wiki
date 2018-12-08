@@ -23,7 +23,7 @@ After that the vector goes into one hidden layer before exiting the neural net, 
 
 ### Training:
 
-1000 AIs are created, and each has a random set of weights. Each AI plays 10.000 rounds of poker against a Bot Opponent with clear playing instructions (ex. Call all hands above 5, raise all hands above 8). After each round the winning of the AI are counted and added to its total. The AIs Money as well as its opponents money is renewed. The best performing AIs after the 10.000 rounds are then used to generate a new generation of 1000 AIs and so on.
+1000 AIs are created, and each has a random set of weights. Each AI plays 10.000 rounds of poker against a Bot Opponent with clear playing instructions (ex. Call all hands above 5, raise all hands above 8). After each round the winnings of the AI are counted and added to its total. The AIs Money as well as its opponents money is renewed. The best performing AIs after the 10.000 rounds are then used to generate a new generation of 1000 AIs and so on (genetic algorithm).
 
 ### Second Stage:
 When the first round of training gives sufficient results, the game gets updated. A second card is added and the game will continue post-flop. Neural Networks will be created that are experts in flop,turn and river play.
