@@ -6,7 +6,7 @@ Welcome to the pokerAI wiki!
 
 pokerAI.name="**PzkD**";
 
-![123](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiY-6HAsZDfAhXGLlAKHQTuCFUQjRx6BAgBEAU&url=https%3A%2F%2Fwww.bettingarbitrage.eu%2Ftexas-hold-em.html&psig=AOvVaw2u2oZG4nudqJ06Ek1mTWnw&ust=1544363761993971)
+![123](https://cdnph.upi.com/svc/sv/upi_com/6431429965877/2015/1/96a868bf0161e635401d1daa83df8a0d/Brains-vs-AI-Computer-faces-poker-pros-in-no-limit-Texas-Holdem.jpg)
 
 ## The Neural Network:
 
