@@ -11,7 +11,7 @@ pokerAI.name="**PzkD**";
 ## The Neural Network:
 
 ### General Information:
-The neural network is fed a 10-dimensional vector:
+The neural network is fed a 11-dimensional vector:
 
 1. **PzkD Card** (The card the AI gets dealt).
 2. **PzkD Money** (The amount of money the AI has available to bet).
@@ -22,7 +22,8 @@ The neural network is fed a 10-dimensional vector:
 7. **Active Players** (The amount of players that are currently still playing).
 8. **Big Blind Value** (The mandatory bet for the player currently in the "Big blind" position).
 9. **Current round PzkD bet** (The amount of money the AI has put into the pot in the current round).
-10. **Current round max bet** (The biggest amount of money put into the pot in this round. All players have to match this amount to continue playing).
+10. **Amount to Call** (The amount the AI has to pay to match the current maximum bet).
+11. **Preflop Opponents** (The number of opponents at the beginning of the round).
 
 After that the vector goes into one hidden layer before exiting the neural net, using the sigmoid activating function. The single output of the Neural Network indicates the percentage of the AI's current stack that should go into the pot.
 
