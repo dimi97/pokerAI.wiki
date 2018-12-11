@@ -1,5 +1,7 @@
 Welcome to the pokerAI wiki!
 
+_**(Under construction)**_
+
 # Version V1:
 
 
