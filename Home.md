@@ -27,11 +27,15 @@ The neural network is fed a 11-dimensional vector:
 10. **Amount to Call** (The amount the AI has to pay to match the current maximum bet).
 11. **Preflop Opponents** (The number of opponents at the beginning of the round).
 
-After that the vector goes into one hidden layer before exiting the neural net, using the sigmoid activating function. The single output of the Neural Network indicates the percentage of the AI's current stack that should go into the pot.
+After that the vector goes into one hidden layer before exiting the neural net, using the sigmoid activating function. The single output of the Neural Network indicates the equity of the AI (expected winning percentage). After the equity (along with other parameters) is inserted into a new Neural Network that calculates the optimal bet size for the player.
 
 ![Neural Network](https://cdn-images-1.medium.com/max/1200/1*RGV6Bb3ChmVWsA8Q6Qth6Q.png)
 
-### Training (Genetic Algorithm):
+### Training:
+
+The equity calculator is trained using gradient descent.
+
+For the bet sizing:
 
 1000 AIs are created, and each has a random set of weights. Each AI plays 10.000 rounds of poker against a Bot Opponent with clear playing instructions (ex. Call all hands above 5, raise all hands above 8). After each round the winnings of the AI are counted and added to its total. The AIs Money as well as its opponents money is renewed. The best performing AIs (fitness function:Amount of money earned) after the 10.000 rounds are then used to generate a new generation of 1000 AIs and so on (genetic algorithm).
 
