@@ -13,7 +13,7 @@ pokerAI.name="**PzkD**";
 ## The Neural Network:
 
 ### General Information:
-The neural network is fed a 11-dimensional vector:
+The neural network is fed a 11-dimensional vector (Update:Input vector has changed to 34 dimensions):
 
 1. **PzkD Card** (The card the AI gets dealt).
 2. **PzkD Money** (The amount of money the AI has available to bet).
